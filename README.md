@@ -8,5 +8,7 @@ I also worked on the evil ghost emf atk which is currently just a jumpscares as 
 - ### general
 I also just did lots of gametesting and polishing.
 I worked on making sure the tutorial worked 
+- ### how I made it
+- I made it in microstudio
 
 
